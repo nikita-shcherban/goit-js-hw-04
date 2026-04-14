@@ -4,7 +4,7 @@ function isEnoughCapacity(products, containerSize) {
   for (const size of sizeProducts) {
     totalProducts += size;
   }
-  if (totalProducts < containerSize) {
+  if (totalProducts <= containerSize) {
     return true;
   } else {
     return false;
